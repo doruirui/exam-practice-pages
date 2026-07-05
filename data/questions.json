@@ -1,0 +1,4042 @@
+{
+  "meta": {
+    "title": "English Scientific Paper Writing 题库",
+    "masteryTarget": 3,
+    "masteryRule": "累计答对 3 次即掌握",
+    "units": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "types": {
+      "choice": "选择题",
+      "judgment": "判断题",
+      "cloze": "选词填空"
+    }
+  },
+  "questions": [
+    {
+      "unit": 1,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following sources cannot be classified as the primary sources?",
+      "answer": "D",
+      "options": [
+        "Scientific journals.",
+        "Government documents.",
+        "Interviews and surveys.",
+        "Journals of abstracts."
+      ],
+      "id": "u1-choice-001"
+    },
+    {
+      "unit": 1,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following sources cannot be classified as the secondary sources?",
+      "answer": "A",
+      "options": [
+        "Scientific journals.",
+        "Monographs.",
+        "Bibliographies.",
+        "Essays or reviews."
+      ],
+      "id": "u1-choice-002"
+    },
+    {
+      "unit": 1,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following sources cannot be classified as the tertiary sources?",
+      "answer": "D",
+      "options": [
+        "Fact books.",
+        "Indexes.",
+        "Chronologies.",
+        "Archival materials."
+      ],
+      "id": "u1-choice-003"
+    },
+    {
+      "unit": 1,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In the process of database information retrieval, the following elements of information should be guaranteed except for ______.",
+      "answer": "A",
+      "options": [
+        "quantity",
+        "quality",
+        "accuracy",
+        "reliability"
+      ],
+      "id": "u1-choice-004"
+    },
+    {
+      "unit": 1,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Operators (modifiers) such as AND, NOT, and OR are ______ operators.",
+      "answer": "A",
+      "options": [
+        "Boolean logic",
+        "Truncation",
+        "wildcard",
+        "Proximity"
+      ],
+      "id": "u1-choice-005"
+    },
+    {
+      "unit": 1,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The symbol “?” is mainly used as a ______ operator.",
+      "answer": "C",
+      "options": [
+        "Boolean logic",
+        "Truncation",
+        "wildcard",
+        "Proximity"
+      ],
+      "id": "u1-choice-006"
+    },
+    {
+      "unit": 1,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "To improve your search results, which of the following strategies cannot be used to create a list of key words?",
+      "answer": "D",
+      "options": [
+        "Find terms that start with some scoping searches.",
+        "Identify your research question.",
+        "Break down your research question into key words.",
+        "Pay attention to irrelevant index terms (subject headings)."
+      ],
+      "id": "u1-choice-007"
+    },
+    {
+      "unit": 1,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following strategies cannot be used to broaden your search results?",
+      "answer": "D",
+      "options": [
+        "Find information in the references in your textbooks or papers.",
+        "Search based on information such as authors, references, citations, key words, etc.",
+        "Click on related articles to expand your sources.",
+        "Use more specific search terms."
+      ],
+      "id": "u1-choice-008"
+    },
+    {
+      "unit": 1,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When retrieving information, which of the following methods cannot improve the quality of your search result?",
+      "answer": "C",
+      "options": [
+        "Pay attention to highly cited articles",
+        "Limit the research results by dates, key words, etc..",
+        "Use more general search terms",
+        "Select the appropriate Library Database."
+      ],
+      "id": "u1-choice-009"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Tertiary sources refer to an index and/or textual condensation of primary and secondary sources.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-010"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "SCI covers all disciplines of science, providing indexing and abstracts of journal articles in the world’s most important scientific journals.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-011"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "CNKI has built the most comprehensive system of China academic knowledge resources — China Integrated Knowledge Resources Database.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-012"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A domain name is a human-readable, alphanumeric label used to identify and locate resources on the internet.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-013"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The suffix of a domain name is often an indicator of the type of information you will find there.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-014"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The materials located by using the electronic periodical index & database are of academic level while those obtained through Internet search engines have not gone through a peer-review.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-015"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The web sites retrieved in one engine may differ dramatically from those retrieved in another.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-016"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Advanced searches may return many results, while simple searches will narrow the search without enough information.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-017"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "When you search for articles, the more specific information you enter into the search fields, the more accurate your search will be.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-018"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The search with operator AND will normally retrieve fewer results than if you search for one of the terms on its own. The more terms you enter, the narrower your search becomes.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-019"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The Boolean operator OR expands your search. The more terms you enter, the more documents you will retrieve.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-020"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Operator NOT is generally used to narrow the search result, and it can improve the accuracy of the search result, so we should use it as often as possible.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-021"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A wildcard is a symbol used to replace or represent one or more characters.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-022"
+    },
+    {
+      "unit": 1,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The NEAR proximity operator is used when you want to find the occurrence of search terms close to a specified number of words, in a particular order.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u1-judgment-023"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following factors cannot be used as the key attributes for a good research question of a research paper?",
+      "answer": "D",
+      "options": [
+        "Specificity.",
+        "Specific relevance to a broad scientific community.",
+        "Originality.",
+        "General relevance to a broad scientific community."
+      ],
+      "id": "u2-choice-001"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following is irrelevant to the quality of a research paper?",
+      "answer": "A",
+      "options": [
+        "Correct journal format.",
+        "Creativity.",
+        "Originality.",
+        "Repeatability."
+      ],
+      "id": "u2-choice-002"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following is irrelevant to the writing skills of a research paper?",
+      "answer": "A",
+      "options": [
+        "Academic significance.",
+        "Correct journal format.",
+        "Sufficient evidence.",
+        "Accurate expressions.",
+        "Complex sentences.",
+        "Convincing and valid.",
+        "Standardization.",
+        "Logical development of meaning.",
+        "Academic property.",
+        "complete, concise, clear and coherent",
+        "Correct grammar."
+      ],
+      "id": "u2-choice-003"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Compared with other styles of writing, which of the following is not unique to a research paper?",
+      "answer": "A",
+      "options": [
+        "It repeats tentatively the ideas of others.",
+        "It is a work that shows your innovation.",
+        "It acknowledges all sources you have used.",
+        "It shows that you are part of a community of scholars."
+      ],
+      "id": "u2-choice-004"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Compared with other forms of academic or professional writing, which of the following does not belong to common characteristics of research papers?",
+      "answer": "F",
+      "options": [
+        "Evidence-based",
+        "Structured and organized",
+        "Formal and objective",
+        "Citations and references",
+        "Peer-reviewed",
+        "Subjective and biased"
+      ],
+      "id": "u2-choice-005"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Most research proposals will contain the following elements except for ______",
+      "answer": "A",
+      "options": [
+        "Preface",
+        "Title page",
+        "C. Introduction",
+        "Research design"
+      ],
+      "id": "u2-choice-006"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following elements is not indispensable in a research proposal?",
+      "answer": "A",
+      "options": [
+        "To tell the thesis committee that your supervisor agrees to continue the project.",
+        "To address what you plan to accomplish and how you are going to do it.",
+        "To show that you have a good grasp of the relevant literature and the major issues.",
+        "To demonstrate that your writing is coherent, clear and compelling."
+      ],
+      "id": "u2-choice-007"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The functions of the title in a research paper do not necessarily include ______.",
+      "answer": "D",
+      "options": [
+        "To show the most important achievement(s) in the research.",
+        "To indicate both the specific study and the general research field",
+        "To illustrate the unique research methodology.",
+        "To create a sensational effect for the readers."
+      ],
+      "id": "u2-choice-008"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The broad categories of titles in research papers do not include ______ titles.",
+      "answer": "D",
+      "options": [
+        "declarative",
+        "informative",
+        "interrogative",
+        "performative"
+      ],
+      "id": "u2-choice-009"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In research papers, compound titles have a subtitle, which is not used to ______.",
+      "answer": "D",
+      "options": [
+        "provide additional context",
+        "provide geographic or temporal scope of the research",
+        "inform about the study design",
+        "add irrelevant substance to a provocative or a literary title"
+      ],
+      "id": "u2-choice-010"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following phrases is not redundant in the title of a research paper?",
+      "answer": "D",
+      "options": [
+        "“A study of…”",
+        "“Investigation on…”",
+        "“Research on…”",
+        "“Plasticity of…”"
+      ],
+      "id": "u2-choice-011"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Before a countable noun in plural form or uncountable noun in the title of a research paper, which of the following articles should be used?",
+      "answer": "D",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "Zero article"
+      ],
+      "id": "u2-choice-012"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "APA Style uses two types of capitalization for titles of works (such as paper titles) and headings within works: ______ case and sentence case.",
+      "answer": "D",
+      "options": [
+        "subjective",
+        "objective",
+        "possessive",
+        "title"
+      ],
+      "id": "u2-choice-013"
+    },
+    {
+      "unit": 2,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following words don’t need to be capitalized in the title of a research paper?",
+      "answer": "A",
+      "options": [
+        "Conjunctions.",
+        "Verbs.",
+        "Adjectives.",
+        "Nouns."
+      ],
+      "id": "u2-choice-014"
+    },
+    {
+      "unit": 2,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A research paper is a written document that presents the author’s original research, analysis, and interpretation of a specific topic or issue.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u2-judgment-015"
+    },
+    {
+      "unit": 2,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A vital step in research is to form a hypothesis based on thoughtful analysis of previous researches and their limitations, or problems and a possible solution.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u2-judgment-016"
+    },
+    {
+      "unit": 2,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A research paper synthesizes your discoveries about a research project and your judgment, interpretation, and evaluation of the discoveries.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u2-judgment-017"
+    },
+    {
+      "unit": 2,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A research proposal should convince others that you have a worthwhile research project and that you have the competence and the work-plan to complete it.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u2-judgment-018"
+    },
+    {
+      "unit": 2,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Titles in noun phrases including gerunds are conventional and widely used in scientific research papers.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u2-judgment-019"
+    },
+    {
+      "unit": 2,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "When the title of a research paper consists of two parts, the relation between the two parts is the broad research field → specific study case.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u2-judgment-020"
+    },
+    {
+      "unit": 2,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A research paper requires its author to strictly adopt the correct academic style, which contains many elements from text structure to sentence pattern and word choice.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u2-judgment-021"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "A research paper is an academic record of new results of an experimental, ______ (theory) or observational scientific research or innovative insights and knowledge on a certain academic subject.",
+      "answer": "theoretical",
+      "id": "u2-cloze-022"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The argumentative paper presents two sides of a ______ (controverse) issue in one paper.",
+      "answer": "controversial",
+      "id": "u2-cloze-023"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "An ______ (academy) dissertation is a research paper on a course-related subject for a university degree.",
+      "answer": "academic",
+      "id": "u2-cloze-024"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "A ______ (science) thesis is written based on a student’s own research for graduation or academic degree.",
+      "answer": "scientific",
+      "id": "u2-cloze-025"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "A review is an examination and ______ (discuss) of a range of information relevant to a particular subject.",
+      "answer": "discussion",
+      "id": "u2-cloze-026"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "A communication is an important information ______ (change) in a relevant journal or website.",
+      "answer": "exchange",
+      "id": "u2-cloze-027"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "An empirical research paper is based on the ______ (datum) collected from experiments or experience.",
+      "answer": "data",
+      "id": "u2-cloze-028"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "A paper of ______ (text) research refers to a paper on research of a topic concluded from data of literature",
+      "answer": "textual",
+      "id": "u2-cloze-029"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "A paper of technical competence refers to a paper on research of practical technology problems or _____ (apply)",
+      "answer": "application",
+      "id": "u2-cloze-030"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "An analytical research paper is essentially a sub-type of an informative research paper, in which the author must be able to conduct ______ (fact) analysis of the data to evaluate his research materials in an unbiased manner.",
+      "answer": "factual",
+      "id": "u2-cloze-031"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "A ______ (persuade) research paper allows the writer to have an opportunity to convince or influence his targeted readers.",
+      "answer": "persuasive",
+      "id": "u2-cloze-032"
+    },
+    {
+      "unit": 2,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The five-part structure of research papers (Introduction, Method, Results and Discussion plus Abstract) serves as the ______ (concept) basis for the content.",
+      "answer": "conceptual",
+      "id": "u2-cloze-033"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "A well-written abstract serves the following purposes except for ______.",
+      "answer": "A",
+      "options": [
+        "Make search engines difficult to index your published paper.",
+        "Help readers remember key points from your paper.",
+        "Prepare readers to follow the detailed information, analyses, and arguments.",
+        "Let readers get the gist or essence of your paper quickly."
+      ],
+      "id": "u3-choice-001"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Generally, in an abstract, “Conclusion” refers to both ______ and Conclusion.",
+      "answer": "A",
+      "options": [
+        "Discussion",
+        "Introduction",
+        "Results",
+        "Materials & Method"
+      ],
+      "id": "u3-choice-002"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following descriptions of the abstract in a research paper is not right?",
+      "answer": "A",
+      "options": [
+        "An abstract should be written before its complete paper is finished.",
+        "An abstract should briefly present the most important points s of the paper.",
+        "Necessary background information is indispensable.",
+        "Results and conclusions are definitely the central components."
+      ],
+      "id": "u3-choice-003"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The abstract in a research paper should not ______.",
+      "answer": "A",
+      "options": [
+        "be an excerpt from your paper",
+        "be a self-contained text",
+        "be fully understandable on its own",
+        "reflect the structure of your larger work"
+      ],
+      "id": "u3-choice-004"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When writing an abstract, you should never refer to the ______ tense, as the research is already complete.",
+      "answer": "A",
+      "options": [
+        "future",
+        "present simple",
+        "past simple",
+        "present perfect"
+      ],
+      "id": "u3-choice-005"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In writing the “Introduction” of an abstract, ________tense should be used.",
+      "answer": "A",
+      "options": [
+        "present",
+        "past",
+        "future",
+        "present perfect"
+      ],
+      "id": "u3-choice-006"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following tips cannot keep your abstract short and clear?",
+      "answer": "A",
+      "options": [
+        "Avoid active voice.",
+        "Avoid detailed descriptions.",
+        "Avoid long sentences.",
+        "Avoid repetition and filler words."
+      ],
+      "id": "u3-choice-007"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following statements about the length of an Abstract is not correct?",
+      "answer": "C",
+      "options": [
+        "It is required by a specific journal.",
+        "It depends on the total number of words of the paper.",
+        "Generally, the length should be 10% of the total paper.",
+        "It should normally contain no less than 250 content words."
+      ],
+      "id": "u3-choice-008"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following elements can be written in an abstract of a research paper?",
+      "answer": "A",
+      "options": [
+        "hypothesis",
+        "examples",
+        "equations",
+        "tables & figures"
+      ],
+      "id": "u3-choice-009"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "What important element does the sentence “Soil K depletion was greater for hybrid rice than for inbred rice.” express in the Results section of an abstract?",
+      "answer": "A",
+      "options": [
+        "comparison and contrast",
+        "Quantity",
+        "Degree of change",
+        "Relationship"
+      ],
+      "id": "u3-choice-010"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following verbs cannot be used as “discourse marker” to indicate “discussion” in an abstract of an academic paper?",
+      "answer": "A",
+      "options": [
+        "swallow",
+        "indicate",
+        "discuss",
+        "highlight"
+      ],
+      "id": "u3-choice-011"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following rules should not be obeyed when writing abstract of a research paper?",
+      "answer": "A",
+      "options": [
+        "The second person pronoun is formal but the third person pronoun is forbidden.",
+        "Verb abbreviation is not allowed.",
+        "Questions are not recommended and they can be switched into statements.",
+        "Negative forms are not suggested to be used in predicate verb phrases."
+      ],
+      "id": "u3-choice-012"
+    },
+    {
+      "unit": 3,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following statements about the key words in an Abstract is not correct?",
+      "answer": "A",
+      "options": [
+        "List 5-8 key words to follow the universally normal regulation.",
+        "Pick up key words from title.",
+        "Use the words that indicate the core of the research.",
+        "Determine the key words after the paper is finally finished."
+      ],
+      "id": "u3-choice-013"
+    },
+    {
+      "unit": 3,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The proportion of your abstract will vary, depending on the nature and genre of the paper that you are summarizing in your abstract.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u3-judgment-014"
+    },
+    {
+      "unit": 3,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Your abstract should be intelligible on its own, without a reader’s having to read your entire paper.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u3-judgment-015"
+    },
+    {
+      "unit": 3,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Most of your abstract will describe what you have studied in your research and what you have found and what you argue in your paper.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u3-judgment-016"
+    },
+    {
+      "unit": 3,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "It’s a good idea to wait to write your abstract until after you’ve drafted your full paper, so that you know what you’re summarizing.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u3-judgment-017"
+    },
+    {
+      "unit": 3,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Your brief mention of the important limitations to your research allows readers to accurately assess the credibility and generalizability of your research.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u3-judgment-018"
+    },
+    {
+      "unit": 3,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "To keep your abstract short and clear, you should avoid passive sentences because they are often unnecessarily long.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u3-judgment-019"
+    },
+    {
+      "unit": 3,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "When writing the “Hypothesis” for target research which was not verified, we use subjunctive mood.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u3-judgment-020"
+    },
+    {
+      "unit": 3,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "It is a rule to indicate an acronym in bracket in research papers when it is first presented (even in abstract) and will be used frequently.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u3-judgment-021"
+    },
+    {
+      "unit": 3,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "In abstracts, the discourse markers such as “indicated”, “revealed” and “suggest” indicate that “I am going to tell you the results in the following part”.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u3-judgment-022"
+    },
+    {
+      "unit": 3,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "In an abstract, the first person can be applied but frequent use will produce boring or awful effect although in some discipline it is always used.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u3-judgment-023"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "This paper ________ (explore) backpacker interest in volunteer tourism and identifies overlaps in motivations between the two forms of tourism.",
+      "answer": "explores",
+      "id": "u3-cloze-024"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The purpose of this paper is to ________ (analysis) the possible causes of the spatial differences.",
+      "answer": "analyze",
+      "id": "u3-cloze-025"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "In the present study, we carried out a shading experiment to ________(investigation) the effect of variable light availability...",
+      "answer": "investigate",
+      "id": "u3-cloze-026"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "249 self-administered ______ (question) were collected from backpackers within backpacker hostels in central Melbourne, Australia.",
+      "answer": "questionnaires",
+      "id": "u3-cloze-027"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Tree stability was evaluated by measuring trunk ______ (resist) to a lateral deflecting force applied with a rope winch system under both ambient and near-saturated soil conditions.",
+      "answer": "resistance",
+      "id": "u3-cloze-028"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "I ______(develop) and used three crossword puzzles in the spring and fall semesters of 2009 during my Introductory Soil Science Laboratory at Colorado State University.",
+      "answer": "developed",
+      "id": "u3-cloze-029"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Treatments ______(include) unfertilized control (CK) and three different fertilizer treatments (NP, NK, and NPK).",
+      "answer": "included",
+      "id": "u3-cloze-030"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Structural equation modeling revealed that greater environmental concern was related to higher levels of ______ (agree) and Openness...",
+      "answer": "Agreeableness",
+      "id": "u3-cloze-031"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "But model fit improved with the addition of predation ______ (mortal) and the effect of food supply in areas where hunting was least...",
+      "answer": "mortality",
+      "id": "u3-cloze-032"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The findings of this study suggest that a ______ (motivate) overlap exists between backpacker and volunteer tourists…",
+      "answer": "motivational",
+      "id": "u3-cloze-033"
+    },
+    {
+      "unit": 3,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Underline the discourse ______ (mark) to indicate “discussion” in abstracts in the following sentences, paying attention to the tenses.",
+      "answer": "markers",
+      "id": "u3-cloze-034"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following descriptions of Introduction is academically unacceptable?",
+      "answer": "D",
+      "options": [
+        "It is the first portion of an article according to the IMRAD pattern.",
+        "It explains the paper’s main topic and prepares the reader for the rest of the paper.",
+        "It familiarizes the reader with the background of the issue at hand.",
+        "It doesn’t need to reflect why the issue is topical in the research being done globally."
+      ],
+      "id": "u4-choice-001"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Definitions used in Introduction can be written in the following ways except for ______.",
+      "answer": "A",
+      "options": [
+        "compound definitions",
+        "short definitions",
+        "sentence definitions",
+        "extended definitions"
+      ],
+      "id": "u4-choice-002"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following writing actions can’t be taken to establish a territory of research?",
+      "answer": "D",
+      "options": [
+        "Claiming importance of the research.",
+        "Making topic generalizations.",
+        "Reviewing items of previous research.",
+        "Avoiding any reflection of the previous research."
+      ],
+      "id": "u4-choice-003"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "To achieve “Establishing a Niche”, which of the following steps can’t be taken?",
+      "answer": "A",
+      "options": [
+        "Entirely obeying a tradition",
+        "Counter-claiming.",
+        "Indicating a gap.",
+        "Question-raising."
+      ],
+      "id": "u4-choice-004"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "To achieve “Occupying the Niche”, which of the following steps can’t be taken?",
+      "answer": "C",
+      "options": [
+        "Outlining purposes.",
+        "Announcing present research.",
+        "Announcing all findings in detail.",
+        "Indicating article structure."
+      ],
+      "id": "u4-choice-005"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In the Introduction section, the sentence pattern “Few studies/ researchers/attempts...” is used to ________.",
+      "answer": "A",
+      "options": [
+        "indicate the limitation of previous study",
+        "specify the purpose of the research",
+        "make a hypothesis of the research",
+        "introduce the importance of the research area"
+      ],
+      "id": "u4-choice-006"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The following logical connecting terminologies except for ______ can be used to signal “Continuing a tradition”.",
+      "answer": "A",
+      "options": [
+        "“Despite”",
+        "“Hence”",
+        "“Consequently”",
+        "“Therefore”"
+      ],
+      "id": "u4-choice-007"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "To write a good Introduction, which of the following should be avoided?",
+      "answer": "C",
+      "options": [
+        "Stuff suitable general information.",
+        "Pack suitable references.",
+        "Describe conclusions of the study.",
+        "Take neutral attitude to prior research."
+      ],
+      "id": "u4-choice-008"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In a research paper the Introduction section does not answer the question of ______.",
+      "answer": "D",
+      "options": [
+        "Why was this study performed?",
+        "What has been done in previous research?",
+        "What was the specific purpose of the study?",
+        "How was exactly the research conducted?"
+      ],
+      "id": "u4-choice-009"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "A well-organized Introduction presents a shape of ______, the top presenting the general view and the rest narrowing down to the specific research problem.",
+      "answer": "A",
+      "options": [
+        "funnel",
+        "triangle",
+        "circle",
+        "rectangle"
+      ],
+      "id": "u4-choice-010"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The goals of creating a Literature Review in Introduction excludes ______.",
+      "answer": "D",
+      "options": [
+        "To develop a theory or evaluate an existing theory",
+        "To summarize the historical or existing state of a research topic",
+        "To identify a problem in a field of research",
+        "To conclude the study"
+      ],
+      "id": "u4-choice-011"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The purposes of citations include all of the followings except for ______.",
+      "answer": "B",
+      "options": [
+        "indicating when you’re taking information from another source",
+        "showing the author has done far better research than previous scholars",
+        "giving proper credit to the author of that source",
+        "allowing readers to consult your sources for themselves"
+      ],
+      "id": "u4-choice-012"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In citations, the verb tense “simple past” is used when referring to ______.",
+      "answer": "A",
+      "options": [
+        "single study",
+        "areas of inquiry",
+        "current knowledge",
+        "conclusion"
+      ],
+      "id": "u4-choice-013"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The sentence pattern “The aim/purpose/of this paper/investigation is to give...” is used in the introduction to a research paper to ______.",
+      "answer": "A",
+      "options": [
+        "specify the purpose of the research",
+        "indicate the limitation of previous study",
+        "make a hypothesis of the research",
+        "introduce the importance of the research area"
+      ],
+      "id": "u4-choice-014"
+    },
+    {
+      "unit": 4,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In a research paper, which of the following ways cannot indicate old information?",
+      "answer": "A",
+      "options": [
+        "Use “This / These” without summary noun.",
+        "Repeat the words.",
+        "Use pronouns or demonstrative pronouns.",
+        "Use the synonyms of the words."
+      ],
+      "id": "u4-choice-015"
+    },
+    {
+      "unit": 4,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The functions of Introduction are to arouse a reader’s interest and offer enough information to prepare readers to understand the paper and evaluate the findings of the study.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u4-judgment-016"
+    },
+    {
+      "unit": 4,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The Introduction section provides all background information whether directly or indirectly related to the current research.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u4-judgment-017"
+    },
+    {
+      "unit": 4,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Swales showed that establishing a research niche is often signaled by specific terminology that expresses a contrasting viewpoint, a critical evaluation of gaps in the literature, etc.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u4-judgment-018"
+    },
+    {
+      "unit": 4,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The subject area of interest can be clearly identified in the first few sentences in the Introduction section.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u4-judgment-019"
+    },
+    {
+      "unit": 4,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Literature review provides the research background, shows what has been done in the current research field, and what gaps exist in the knowledge.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u4-judgment-020"
+    },
+    {
+      "unit": 4,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "It is important to cite sources in Introduction as evidence of the claims you are making.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u4-judgment-021"
+    },
+    {
+      "unit": 4,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Failing to properly cite your sources counts as plagiarism, since you’re presenting someone else’s ideas as if they were your own.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u4-judgment-022"
+    },
+    {
+      "unit": 4,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Reference sources are usually ordered according to their publication date.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u4-judgment-023"
+    },
+    {
+      "unit": 4,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "When writing the Introduction section, we can use simple present tense, present perfect tense and simple past tense.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u4-judgment-024"
+    },
+    {
+      "unit": 4,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "To improve the coherence of your paragraphs, follow the “old-to-new” sequence: except for your paragraphs’ topic sentences, try to begin each sentence with “old information”.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u4-judgment-025"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "When establishing a territory of research, it is ______ (obligate) to show where prior research has been inadequate in addressing the research problem.",
+      "answer": "obligatory",
+      "id": "u4-cloze-026"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "When establish a niche, you’d better utilize a neutral, ______ (contrast) statement that expresses a new perspective without giving the appearance of trying to diminish the validity of other people’s research.",
+      "answer": "contrastive",
+      "id": "u4-cloze-027"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The literature review must be defined by a ______ (guide) concept (e.g., your research objective, the problem or issue you are discussing, or your argumentative thesis).",
+      "answer": "guiding",
+      "id": "u4-cloze-028"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The purpose of ______ (narrate) review is to describe the current state of the research on specific topic/research and to offer a critical analysis of the literature reviewed.",
+      "answer": "narrative",
+      "id": "u4-cloze-029"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Write key words in the first few sentences of the introduction to a paper to make them ______ (notice)",
+      "answer": "noticeable",
+      "id": "u4-cloze-030"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The citation model of “previous research findings + (researchers + publication year)” is ______ (inform) prominent.",
+      "answer": "information",
+      "id": "u4-cloze-031"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The citation model of “researcher + (publication year) + previous research findings” is ______ (authority) prominent.",
+      "answer": "author",
+      "id": "u4-cloze-032"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Some of the _____ (discipline) that have employed crossword puzzles include information systems (Gomez and Scher, 2005)",
+      "answer": "disciplines",
+      "id": "u4-cloze-033"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Davis (1997) _____ (employ) a Chutes and Ladders approach in teaching nitrogen transformations to cooperative extension audiences.",
+      "answer": "employed",
+      "id": "u4-cloze-034"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The two hypotheses regarding the use of crossword puzzles as graded, group exercises were ______(formulate) as follows: Hypothesis 1…Hypothesis 2….",
+      "answer": "formulated",
+      "id": "u4-cloze-035"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "They only focused on the response of plants to ______ (space) changes in light availability and not temporal variability in the environmental constraints on plants.",
+      "answer": "spatial",
+      "id": "u4-cloze-036"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "A number of studies have indicated that changes in the ______ (available) of light may result in variation in growth-related traits.",
+      "answer": "availability",
+      "id": "u4-cloze-037"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Such observations led us to ______ (hypothesis) that dark skin evolved to protect the body’s folate stores from destruction.",
+      "answer": "hypothesize",
+      "id": "u4-cloze-038"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Although testing theories have advanced over the last few decades, MC has been inherited thereafter as a ______ (value) testing technique.",
+      "answer": "valuable",
+      "id": "u4-cloze-039"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "It is a bare fact that MC is an ______ (dispense) part of many authoritative English tests, such as CET, WSK, TOEFL, and GRE.",
+      "answer": "indispensable",
+      "id": "u4-cloze-040"
+    },
+    {
+      "unit": 4,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "This paper, hoping to draw some attention to the design of MC, brings forth two ______ (fundament) principles in the design of vocabulary MC options.",
+      "answer": "fundamental",
+      "id": "u4-cloze-041"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The Materials and Methods section needs to be only focused on the research and should not be very ______.",
+      "answer": "A",
+      "options": [
+        "bulky",
+        "clear",
+        "specific",
+        "detailed"
+      ],
+      "id": "u5-choice-001"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Sufficient detail must be provided in the Materials and Methods section to allow any competent investigator to ________ the experiments to obtain similar results.",
+      "answer": "A",
+      "options": [
+        "replicate",
+        "redesign",
+        "revise",
+        "reproach"
+      ],
+      "id": "u5-choice-002"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In the materials and methods section, the materials category does not include ______.",
+      "answer": "A",
+      "options": [
+        "data collection",
+        "the samples",
+        "materials",
+        "instruments"
+      ],
+      "id": "u5-choice-003"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In the materials and methods section, the methods category does not describe ______.",
+      "answer": "A",
+      "options": [
+        "the samples",
+        "sample preparation",
+        "experimental design",
+        "data collection"
+      ],
+      "id": "u5-choice-004"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In the Materials and Methods section, the subheading “________” is one of the three general subheadings that scientific papers often contain, and it describes how the experiment was conducted.",
+      "answer": "B",
+      "options": [
+        "Materials",
+        "Procedures",
+        "Restrictions",
+        "Data analysis"
+      ],
+      "id": "u5-choice-005"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "What kind of specific information does the expression “Observations were conducted at X hospital…” correctly describes?",
+      "answer": "A",
+      "options": [
+        "The physical setting of the study.",
+        "The methodological approach",
+        "The subjects/ participants",
+        "Pre-experiment choices"
+      ],
+      "id": "u5-choice-006"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "______ should not be included in the description of the study site when doing a field study.",
+      "answer": "A",
+      "options": [
+        "Researchers’ full names",
+        "The significant physical features",
+        "The precise location",
+        "The significant biological features"
+      ],
+      "id": "u5-choice-007"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Data analysis is a systematic process of inspecting, cleaning, transforming, and modeling data, rather than ______.",
+      "answer": "A",
+      "options": [
+        "recording figures only.",
+        "uncovering meaningful insights",
+        "supporting decision-making",
+        "solving specific problems"
+      ],
+      "id": "u5-choice-008"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The purpose of ______ analysis is to draw conclusions or make predictions about a population based on sample data.",
+      "answer": "A",
+      "options": [
+        "inferential",
+        "descriptive",
+        "diagnostic",
+        "prescriptive"
+      ],
+      "id": "u5-choice-009"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When identifying a person’s marital status, we are collecting ______ data.",
+      "answer": "A",
+      "options": [
+        "categorical",
+        "qualitative",
+        "quantitative",
+        "prescriptive"
+      ],
+      "id": "u5-choice-010"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In qualitative research, the commonly used methods do not include ______ analysis.",
+      "answer": "A",
+      "options": [
+        "regression",
+        "content",
+        "discourse",
+        "narrative"
+      ],
+      "id": "u5-choice-011"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The methods section contains verbs in the ______ tense because data collection and analysis are typically completed by the time researchers start working on their manuscript.",
+      "answer": "A",
+      "options": [
+        "past",
+        "present",
+        "future",
+        "present perfect"
+      ],
+      "id": "u5-choice-012"
+    },
+    {
+      "unit": 5,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In academic paper writing, single verbs are usually more ________ than verbal phrases.",
+      "answer": "A",
+      "options": [
+        "formal",
+        "informal",
+        "unacceptable",
+        "prohibited"
+      ],
+      "id": "u5-choice-013"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The purpose of the Method section is to provide a step-by-step description of how you conducted your empirical research to make it transparent and replicable.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-014"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "When describing the materials, if necessary, provide enough details about your experimental protocol.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-015"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Clearly describe your experimental design, including the hypotheses you tested, controls, treatments, variables measured, what you actually measured, what form the data took, etc.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-016"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "If you use animals in your experiment, mention relevant ethical considerations and submit your proposed research methods to the IACUC for approval prior to beginning your research.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-017"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "If human subjects are involved in your experiment, the procedures followed must be in accordance with the relevant Institutional Review Board for your specialty.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-018"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "If the use of proprietary products is critical to the study, trade names have to be mentioned and capitalized to distinguish them from generic names.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-019"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "It should be clear from the Methods section how all of the data in the Results section were obtained.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-020"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "All materials and instruments should be identified, including the supplier’s name and location.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-021"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Very frequently the experimental design and data collection procedures for an experiment cannot be separated and must be integrated together.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-022"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Data analysis transforms unorganized data into actionable information, often through visualizations, statistical summaries, or predictive models.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-023"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "If the authors used a technique from a published study, they should include a citation and a summary of the procedure in the text.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-024"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "When using a method described in another published source, you may report it in exactly the same way it was previously written.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-025"
+    },
+    {
+      "unit": 5,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Passive voice is often appropriate in method sections to show the emphasis on the procedure itself rather than on the researcher who conducted it.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u5-judgment-026"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The four areas were approximately 2km by 2km in size and were ______ (character) by varied development patterns.",
+      "answer": "characterized",
+      "id": "u5-cloze-027"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "______ (complete) study materials were received from 585 residents with a response rate of 61%.",
+      "answer": "Completed",
+      "id": "u5-cloze-028"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The survey included 20 questions, the majority addressing household food procurement, preparation, and ______ (consume).",
+      "answer": "consumption",
+      "id": "u5-cloze-029"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The age range of ______ (participate) was 18-65, 62% were women, 38% were men, 74% self- as Hispanic or Latino, and 23% were unemployed.",
+      "answer": "participants",
+      "id": "u5-cloze-030"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The study area was divided into 10 homogeneous zones ______ (classify) according to the predominant plant formations, plant stratification, topography or recreational use.",
+      "answer": "classified",
+      "id": "u5-cloze-031"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "This research was ______ (conduct) in August 2006 in four neighborhoods designated by municipal planning boundaries within a midsized Canadian municipality.",
+      "answer": "conducted",
+      "id": "u5-cloze-032"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Six trial sites ______ (locate) in the Yellow River Basin were selected in this study.",
+      "answer": "located",
+      "id": "u5-cloze-033"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "They officially designated the area (as) unsuitable for human ______ (habitat).",
+      "answer": "habitation",
+      "id": "u5-cloze-034"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "All procedures involving laboratory animal use were in ______ (accord) with the guidelines of the Institutional Animal Care and Use Committee of Sun Yat-Sen University.",
+      "answer": "accordance",
+      "id": "u5-cloze-035"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Only patients who have appropriate decision making capacity and legal ______ (power) can sign medical informed consent forms.",
+      "answer": "empowerment",
+      "id": "u5-cloze-036"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The plants in each treatment were ______ (divide) into five blocks (10 repetitions per block).",
+      "answer": "divided",
+      "id": "u5-cloze-037"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The algorithm is capable of identifying several different motifs with differing numbers of ______ (occur) in a single dataset.",
+      "answer": "occurrences",
+      "id": "u5-cloze-038"
+    },
+    {
+      "unit": 5,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "______ (irradiate) breast cancer patients should be advised to prevent from smoking to reduce their risk for cardiovascular disease.",
+      "answer": "Irradiated",
+      "id": "u5-cloze-039"
+    },
+    {
+      "unit": 6,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "justify your claims, so you need to ensure that they are clear and understandable.",
+      "answer": "A",
+      "options": [
+        "Results",
+        "Introduction",
+        "Methods",
+        "Discussion"
+      ],
+      "id": "u6-choice-001"
+    },
+    {
+      "unit": 6,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Depending on the discipline, journal, and the nature of the study, the Results, Discussion, and even Conclusion sections can be organized in the following ways except for ______.",
+      "answer": "D",
+      "options": [
+        "Results separate, Discussion and Conclusion combined",
+        "Results and Discussion combined; Conclusion separate",
+        "Results, Discussion, and Conclusion in separate sections",
+        "Results, Discussion, and Conclusion combined"
+      ],
+      "id": "u6-choice-002"
+    },
+    {
+      "unit": 6,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In general, the Results section includes the following elements except for ______.",
+      "answer": "A",
+      "options": [
+        "a very detailed introductory context",
+        "report on data collection, recruitment, and/or participants",
+        "a systematic description of the main findings in a logical order",
+        "Visual elements, such as, figures, charts, maps, tables, etc."
+      ],
+      "id": "u6-choice-003"
+    },
+    {
+      "unit": 6,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "According to Swales & Feak (2012:140–141), which of the following functions the Results section in a research paper can’t achieve?",
+      "answer": "A",
+      "options": [
+        "Interpret the key results of the research.",
+        "Compare and evaluate different data sets.",
+        "Assess theory, common beliefs, or general practice in light of the given data.",
+        "Assess the reliability of the data in terms of the methodology that produced it."
+      ],
+      "id": "u6-choice-004"
+    },
+    {
+      "unit": 6,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When writing the Results section, we’d better use ______ phrases instead of long nouns to make our language visualizable and reduce sentence length.",
+      "answer": "A",
+      "options": [
+        "verbal",
+        "adjective",
+        "adverbial",
+        "prepositional"
+      ],
+      "id": "u6-choice-005"
+    },
+    {
+      "unit": 6,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The most logical way to structure quantitative results is to frame them around your research questions or hypotheses, for which you should not share ______.",
+      "answer": "D",
+      "options": [
+        "A reminder of the type of analysis you used",
+        "A concise summary of each relevant result, both positive and negative",
+        "A brief statement of how each result relates to the question",
+        "any speculation on their meaning or consequences"
+      ],
+      "id": "u6-choice-006"
+    },
+    {
+      "unit": 6,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following items is not essential in the Results section in an academic paper?",
+      "answer": "A",
+      "options": [
+        "Background information",
+        "Comparison between treatment and control groups",
+        "Summary of main results",
+        "Report of general tendency in data"
+      ],
+      "id": "u6-choice-007"
+    },
+    {
+      "unit": 6,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "About the well-written sentence “Nitrogen fertilizer significantly increased soy bean total biomass (P=0.05) regardless of the presence or absence of Rhizobium (Table 1)”, which of the following comments is not reasonable?",
+      "answer": "A",
+      "options": [
+        "The result of adding nitrogen is stated vaguely.",
+        "The word “significantly” is accompanied by the statistical probability level.",
+        "The scientific name Rhizobium is italicized.",
+        "The reader is referred to a table where the data to support the statement can be found."
+      ],
+      "id": "u6-choice-008"
+    },
+    {
+      "unit": 6,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When reporting data in a text, we should follow the principles listed except for ______.",
+      "answer": "C",
+      "options": [
+        "write the text of the Results section concisely and objectively",
+        "avoid repetitive paragraph structures",
+        "interpret the data here",
+        "the transition into interpretive language can be a slippery slope."
+      ],
+      "id": "u6-choice-009"
+    },
+    {
+      "unit": 6,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Tick the steps you think useless for writing Results.",
+      "answer": "D",
+      "options": [
+        "place the unit after the last in a series of numbers all having the same unit.",
+        "Do not reiterate each value from a figure or table.",
+        "Do not present the same data in both a table and figure.",
+        "Stick to one tense only throughout the section."
+      ],
+      "id": "u6-choice-010"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Depending on the discipline, journal, and the nature of the study, the Results, Discussion, and even Conclusion sections can be organized in varying ways.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-011"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "If the Results section and Discussion section are written separately, the Results section systematically report the key findings, and Discussion interprets the findings.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-012"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The Results section should simply state your findings without bias or interpretation.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-013"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The simple past tense should be used to describe the experiments that were completed before the paper was written.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-014"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The present tense should be used to refer to tables, figures, and graphs that we are using to present our results.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-015"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "You need to report your statistical findings, without describing every step of your statistical analysis.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-016"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The key findings in research should be presented and explained to show how they help to address the research question(s) and how they align with the objectives.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-017"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Presenting results that are never discussed; presenting results in chronological order rather than logical order; ignoring results that do not support the conclusions.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-018"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The Results section in an academic paper fully reflects the author’s actual research practice.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-019"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "To summarize results, writers often use visual representations: Tables and figures are commonly included in the results sections to ensure clarity.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-020"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The Results section should give answers to all the hypotheses on the addressed issue.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-021"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "In an academic paper, the results should be listed according to their importance.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-022"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Data in scientific papers are generally presented in one of three ways: text, data tables and figures.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-023"
+    },
+    {
+      "unit": 6,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "We should emphasize the main points of the data and never repeat in the text the information contained in tables and figures.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u6-judgment-024"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Creating a Results section involves ______ (system) presenting and describing the outcomes of the study.",
+      "answer": "systematically",
+      "id": "u6-cloze-025"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The function of the Results section is to objectively present your key results in an orderly and logical sequence using both ______ (illustrate) materials and text.",
+      "answer": "illustrative",
+      "id": "u6-cloze-026"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The traditional notion is that passive voice lends an ______ (person) tone to the writing which was perceived to be more objective and formal.",
+      "answer": "impersonal",
+      "id": "u6-cloze-027"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Using the active voice definitely makes the long sentences less wordy, more ______ (read), and easier to understand.",
+      "answer": "readable",
+      "id": "u6-cloze-028"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "We organize the Results section based on the sequence of tables and figures ______ (summarize) the results of our statistical analysis.",
+      "answer": "summarizing",
+      "id": "u6-cloze-029"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Although the passive voice may be tempting, the use of the active voice makes the action of writing the Results section much more ______ (visual).",
+      "answer": "visualizable",
+      "id": "u6-cloze-030"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Avoid using subjective or emotional words, such as “interestingly” or “unfortunately”, to describe the results as this may cause readers to doubt the ______ (object) of the paper.",
+      "answer": "objectivity",
+      "id": "u6-cloze-031"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "To enhance ______ (credit), ensure that negative results, if any, are included in this section, even if they do not support the research hypothesis.",
+      "answer": "credibility",
+      "id": "u6-cloze-032"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "When describing trends of directions, we use ________ (datum).",
+      "answer": "data",
+      "id": "u6-cloze-033"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The model and ________ (estimate) parameters are presented in Fig. 1.",
+      "answer": "estimated",
+      "id": "u6-cloze-034"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "In particular, greater environmental concern was significantly ________ (associate) with higher levels of Agreeableness, Openness, Neuroticism, and Conscientiousness.",
+      "answer": "associated",
+      "id": "u6-cloze-035"
+    },
+    {
+      "unit": 6,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "In contrast, no significant ________ (relate) was observed with Extraversion (b ¼ .02).",
+      "answer": "relationship",
+      "id": "u6-cloze-036"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following sentences fail to suitably state the functions of “Tables and Figures” in the section of Results?",
+      "answer": "A",
+      "options": [
+        "They are not part of the presentation of the Results.",
+        "They should complement information in the text.",
+        "They can make dense information available to the reader in an accessible way.",
+        "They are particularly useful for presenting detailed information of a statistical nature"
+      ],
+      "id": "u7-choice-001"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Tables are used to display the following information except for ______in a clear and concise manner.",
+      "answer": "A",
+      "options": [
+        "acknowledgement",
+        "numerical data",
+        "categorical information",
+        "summarized findings"
+      ],
+      "id": "u7-choice-002"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following descriptions of the Tables is not correct?",
+      "answer": "A",
+      "options": [
+        "Left-aligned horizontally on the page.",
+        "Numbered chronologically as they appear in the text.",
+        "Referenced in the order they appear in the text.",
+        "Labelled with the table number and descriptive title above the table."
+      ],
+      "id": "u7-choice-003"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "To create effective tables, the following elements except for ______ should be followed.",
+      "answer": "A",
+      "options": [
+        "Use maximal design elements",
+        "Determine the purpose",
+        "Choose an appropriate design",
+        "Follow formatting guidelines"
+      ],
+      "id": "u7-choice-004"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following is not a mistake to avoid when creating an effective Table?",
+      "answer": "A",
+      "options": [
+        "Consistent Formatting.",
+        "Overloading Information.",
+        "Lack of Explanation.",
+        "Duplicating Content."
+      ],
+      "id": "u7-choice-005"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The Figure caption should not be ______.",
+      "answer": "A",
+      "options": [
+        "prescriptive",
+        "descriptive",
+        "concise",
+        "comprehensive"
+      ],
+      "id": "u7-choice-006"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following fails to suitably describe the purpose of figures in research papers?",
+      "answer": "C",
+      "options": [
+        "Simplify Complex Data.",
+        "Enhance Clarity.",
+        "Highlight all Findings.",
+        "Support the Narrative."
+      ],
+      "id": "u7-choice-007"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "______ explains symbols, colors, or patterns used in the Figure.",
+      "answer": "A",
+      "options": [
+        "Legend",
+        "Title",
+        "Caption",
+        "Axis Labels"
+      ],
+      "id": "u7-choice-008"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In a research paper, figures are not used to ______.",
+      "answer": "A",
+      "options": [
+        "gather large data in small space",
+        "summarize key data or findings",
+        "explain processes or workflows",
+        "show relationships between variables"
+      ],
+      "id": "u7-choice-009"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "______ show relationships or correlations between variables.",
+      "answer": "A",
+      "options": [
+        "Scatter Plot",
+        "Line Graph",
+        "Bar Graph",
+        "Flowchart"
+      ],
+      "id": "u7-choice-010"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following tools can be used to create interactive and advanced data visualizations?",
+      "answer": "A",
+      "options": [
+        "Tableau",
+        "Microsoft Excel",
+        "R and Python",
+        "Canva"
+      ],
+      "id": "u7-choice-011"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When creating an effective figure, we should avoid the following common mistakes except for ______.",
+      "answer": "A",
+      "options": [
+        "consistent Design",
+        "Overloading Figures",
+        "Poor Quality",
+        "Ignoring Guidelines"
+      ],
+      "id": "u7-choice-012"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following questions a Legend does not necessarily answer?",
+      "answer": "A",
+      "options": [
+        "Where did you do it?",
+        "What is it?",
+        "Why did you do it?",
+        "What were the results?"
+      ],
+      "id": "u7-choice-013"
+    },
+    {
+      "unit": 7,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When crating tables and figures, you should use the past tense to ________.",
+      "answer": "A",
+      "options": [
+        "state past facts",
+        "refer to tables & figures",
+        "Explain the results and generalization",
+        "Compare with other tests or results"
+      ],
+      "id": "u7-choice-014"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A table is made up of a caption or title, column titles and a table body (which contains quantitative or qualitative data), it may also include footnotes.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-015"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Tables are read from top to bottom, so titles are placed above the body of the table and are left-aligned.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-016"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Table legends are quite different from figure legends. Usually, they consist only of a single phrase or sentence.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-017"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "When using numerical data with decimals in table body, try to make the decimal points line up whenever possible.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-018"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Table gridlines should be invisible and only horizontal lines separating the caption, column titles and footnotes from each other should be left visible.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-019"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "In a table, the first column contains the independent variables by which you are seeking to present and describe the dependent variable(s).",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-020"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "In the text of the paper, refer to the table within parentheses and summarize the content without repeating the data.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-021"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Captions for tables are placed above the table (typically left aligned), and captions for figures are placed below the figure.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-022"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Whether it’s a graph, chart, image, or diagram, figures help readers quickly interpret and understand the results and key points of a study.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-023"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Figures are read from bottom to up, so captions are placed below the figure and are left-justified.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-024"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A figure Caption offers enough information for readers to understand the figure without relying on the main text.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-025"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "If the figure uses data from external sources, provide proper attribution in the caption or reference list.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-026"
+    },
+    {
+      "unit": 7,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "In the legend, you will need to explain each panel that you label and give the reader a brief takeaway of what it shows.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u7-judgment-027"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Every Table or Figure should be clear, labelled, ______ (abbreviate) defined, and have a caption and legends.",
+      "answer": "abbreviations",
+      "id": "u7-cloze-028"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Tables and figures are numbered ______ (chronological) in the order in which they appear in the text.",
+      "answer": "chronologically",
+      "id": "u7-cloze-029"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Tables and figures should be numbered ________ (separate) in their own system.",
+      "answer": "separately",
+      "id": "u7-cloze-030"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "In research papers, a table is a structured ______ (arrange) of data organized into rows and columns.",
+      "answer": "arrangement",
+      "id": "u7-cloze-031"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Tables serve as a visual aid that complements the text by summarizing results, presenting comparisons, or organizing information ______ (system).",
+      "answer": "systematically",
+      "id": "u7-cloze-032"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "They enhance the clarity and ______ (access) of research findings, allowing readers to quickly grasp key points without wading through dense text.",
+      "answer": "accessibility",
+      "id": "u7-cloze-033"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Note the ______ (minimize) use of lines to delineate different components of the table, and use of a serif font rather than a sans serif font to present your data efficiently.",
+      "answer": "minimal",
+      "id": "u7-cloze-034"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "In a Table, ______ (number) data containing decimal points should be centered and aligned by decimal point.",
+      "answer": "numeric",
+      "id": "u7-cloze-035"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Figures in research papers refer to graphical or visual ______ (present) of information, data, or concepts.",
+      "answer": "presentations",
+      "id": "u7-cloze-036"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Follow the specific formatting ______ (require) of your journal or citation style (e.g., APA, MLA, or Chicago).",
+      "answer": "requirements",
+      "id": "u7-cloze-037"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Lack of context is a prevalent issue, where figures or tables are presented without sufficient ______ (context) information, making interpretation challenging.",
+      "answer": "contextual",
+      "id": "u7-cloze-038"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Overemphasis on aesthetics at the expense of clarity and ______ (accurate) is another pitfall to be cautious about.",
+      "answer": "accuracy",
+      "id": "u7-cloze-039"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Authors should highlight essential information, using ______ (supplement) materials for additional details while keeping the main visuals concise.",
+      "answer": "supplementary",
+      "id": "u7-cloze-040"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Table 2 ________ (present) the ranking and ratings of backpacker motivations for both respondent groups.",
+      "answer": "presents",
+      "id": "u7-cloze-041"
+    },
+    {
+      "unit": 7,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Legends provide extra information, different from that in the main body of the Results section, to indicate other necessary ________ (explain)",
+      "answer": "explanation",
+      "id": "u7-cloze-042"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In the AIMRD macro-level structure, the following moves except for ______ appear to be standard concluding moves across all disciplines.",
+      "answer": "A",
+      "options": [
+        "Provide background information",
+        "Summarize the study",
+        "Evaluate the study",
+        "Make recommendations"
+      ],
+      "id": "u8-choice-001"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The main function of Discussion and Conclusion section in a paper is to explain, compare, and _______ the results of your research.",
+      "answer": "A",
+      "options": [
+        "evaluate",
+        "summarize",
+        "collect",
+        "decompose"
+      ],
+      "id": "u8-choice-002"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The ______ section analyzes the result and the hypothesis, shows your attitude to the present research, makes the conclusion, and proposes suggestions for further research.",
+      "answer": "A",
+      "options": [
+        "Discussion",
+        "Results",
+        "Hypothesis",
+        "Conclusion"
+      ],
+      "id": "u8-choice-003"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The following rules except for ______ can be applied to every discussion section to create a framework.",
+      "answer": "B",
+      "options": [
+        "place the findings in context.",
+        "only mention and discuss the expected results.",
+        "address limitations or weaknesses in the research.",
+        "provide a brief look at potential follow-up research studies."
+      ],
+      "id": "u8-choice-004"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When writing the Discussion section, an author should be aware of the following pitfalls except for ______.",
+      "answer": "A",
+      "options": [
+        "don’t rewrite the results section",
+        "draw conclusions from the findings without support",
+        "bring up new information",
+        "cherry-pick the results to analyze"
+      ],
+      "id": "u8-choice-005"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When writing the discussion section, which of the following approaches cannot be utilized to interpret the data?",
+      "answer": "A",
+      "options": [
+        "Decontextualizing your findings within previous research and theory.",
+        "Identifying correlations, patterns, and relationships among the data.",
+        "Discussing whether the results supported your hypothesis.",
+        "Explaining unexpected results and evaluating their significance."
+      ],
+      "id": "u8-choice-006"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In an academic paper, the ________section explains whether you solved the problem completely, or how much progress you’ve made in your field because of your work.",
+      "answer": "A",
+      "options": [
+        "Conclusion",
+        "Results",
+        "Hypothesis",
+        "Discussion"
+      ],
+      "id": "u8-choice-007"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following descriptions fail to point out the purposes of a Conclusion?",
+      "answer": "A",
+      "options": [
+        "Simply provide an overview of a paper.",
+        "Reiterate why your research is important.",
+        "Leave readers feeling both satisfied yet hungry for more.",
+        "Help readers spark their desire to further explore the subject."
+      ],
+      "id": "u8-choice-008"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When writing the conclusion section, you should not ______.",
+      "answer": "A",
+      "options": [
+        "introduce new information",
+        "keep it short and sweet",
+        "address whether or not it answers your research questions.",
+        "mention the limitations of your study and their implications"
+      ],
+      "id": "u8-choice-009"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The language in the Discussion and Conclusion section should not be ________.",
+      "answer": "A",
+      "options": [
+        "ambiguous",
+        "correct",
+        "clear",
+        "concise"
+      ],
+      "id": "u8-choice-010"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "______ cannot be utilized to summarize the main findings in the discussion section.",
+      "answer": "A",
+      "options": [
+        "In line with the hypothesis…",
+        "The results indicate that…",
+        "The data suggest that…",
+        "This analysis supports …"
+      ],
+      "id": "u8-choice-011"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which element is represented by the statement “Further research is required to provide a greater depth of understanding of backpacker motivations…”?",
+      "answer": "A",
+      "options": [
+        "Recommendation",
+        "Agreement",
+        "Implication",
+        "Limitation"
+      ],
+      "id": "u8-choice-012"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following expressions cannot be used to express “Implication”?",
+      "answer": "A",
+      "options": [
+        "The result fits into…",
+        "Further progress can be provided by this…",
+        "The findings imply that…",
+        "Our data leave open the question of whether…"
+      ],
+      "id": "u8-choice-013"
+    },
+    {
+      "unit": 8,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following expressions can be used to express “Finding review”?",
+      "answer": "A",
+      "options": [
+        "The research work reveals that…",
+        "The result obtained agrees with…",
+        "This experiment has not shown…",
+        "The above account of…"
+      ],
+      "id": "u8-choice-014"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "While “Move 1. Provide Background Information” not obligatory, this move is standard across disciplines, can occur at any point in a cycle of moves, and often initiates a new cycle.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-015"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "As there is usually more than one result, discussion sections are often structured into a series of discussion cycles.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-016"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "When offering explanations and suggesting implications of the findings, the language used is very tentative or cautious.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-017"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "You can organize your discussion around key themes, hypotheses, or research questions, following the same structure as your results section.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-018"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "You should only mention limitations that are directly relevant to your research objectives and share how much impact they had on achieving the aims of your research.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-019"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "When making suggestions, just state that more studies should be done, not giving concrete ideas for how future work can build on areas that your own research was unable to address.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-020"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "In dissertations and research papers, conclusions tend to be more complex and will also include sections on the significance of the findings and recommendations for future work.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-021"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Conclusions may be optional in research articles where consolidation of the study and general implications are covered in the Discussion section.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-022"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Swales & Feak (2012) stated that one of the challenges in writing conclusion is to find something that is worth saying and reasonably followed from the data.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-023"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Let pictures do the talking in your conclusion — if you have made good use of tables and figures you’ll only need to describe general trends.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-024"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "You only need to direct your readers to important information rather than too much details in the Conclusion section.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-025"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The Conclusion section can be regarded as the summary of the Results and Discussion sections, so, it can be included in the Discussion section.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-026"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "It is acceptable to point out the limitations of your research in the Discussion section and to put forward recommendations for further study.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-027"
+    },
+    {
+      "unit": 8,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "In SCI papers, tentative words are used to express the results that did not appear directly in the experiments.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u8-judgment-028"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "There are two types of reference to previous research: ______ (compare) of previous research with present research and support of previous research for present research.",
+      "answer": "comparison",
+      "id": "u8-cloze-029"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Writers may make a ______ (general) claim arising from results; however, doing so is discipline-specific and study-design specific.",
+      "answer": "generalizable",
+      "id": "u8-cloze-030"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Discussion refers to considering both sides of a question before reaching a conclusion or considering the results of research and the ______ (imply) of these results.",
+      "answer": "implications",
+      "id": "u8-cloze-031"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "______ (limit) aren’t about listing your errors, but about providing an accurate picture of what cannot be concluded from your study.",
+      "answer": "Limitations",
+      "id": "u8-cloze-032"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Limitations might be due to your overall research design, specific ______ (method) choices, or unanticipated obstacles that emerged during your research process.",
+      "answer": "methodological",
+      "id": "u8-cloze-033"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Concluding paragraphs of the discussion can explain what research will likely identify knowledge gaps your study left ______ (address).",
+      "answer": "unaddressed",
+      "id": "u8-cloze-034"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "______ (conclude) usually serve to summarize and bring together the main areas covered in the writing and give a final comment or judgement on this.",
+      "answer": "Conclusions",
+      "id": "u8-cloze-035"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The species-specific responses were ______ (consist) with earlier observations of root development.",
+      "answer": "consistent",
+      "id": "u8-cloze-036"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "These studies did not explore the effect of ______ (different) in light availability at a specific stage on subsequent reproduction.",
+      "answer": "differences",
+      "id": "u8-cloze-037"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The variation in light availability during the specific rosette stage affected ______ (produce) traits and plant size at maturity in the second year.",
+      "answer": "reproductive",
+      "id": "u8-cloze-038"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The ______ (competent) and experience of the older workers in this specific job may have compensated for their reduced stamina.",
+      "answer": "competence",
+      "id": "u8-cloze-039"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "This study suggests that the ______ (act) to driving situations are not fully determined by the objective facts.",
+      "answer": "reactions",
+      "id": "u8-cloze-040"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "It would be ______ (benefit) to replicate this study on larger and different populations.",
+      "answer": "beneficial",
+      "id": "u8-cloze-041"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "It is inferred that the seed size is associated with the ______ (survive) and fecundity.",
+      "answer": "survivorship",
+      "id": "u8-cloze-042"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "Hilborn et al. showed that these negative consequences could be mitigated by increases in ______ (force) of wildlife laws by protected area authorities.",
+      "answer": "enforcement",
+      "id": "u8-cloze-043"
+    },
+    {
+      "unit": 8,
+      "part": "Part III",
+      "type": "cloze",
+      "typeLabel": "选词填空",
+      "question": "The data gathered over a longer period of time will allow for a more accurate ________ (represent) of the backpacker market, allowing generalizations to be made.",
+      "answer": "representation",
+      "id": "u8-cloze-044"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When writing an academic paper, by citing the sources we can ensure the following qualities of the paper except for ______.",
+      "answer": "A",
+      "options": [
+        "plagiarism",
+        "reliability",
+        "accuracy",
+        "verifiability"
+      ],
+      "id": "u9-choice-001"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following information cannot be considered as the content of citations?",
+      "answer": "D",
+      "options": [
+        "words (quotations, phrases, sayings)",
+        "thoughts or ideas",
+        "audio or visual material",
+        "common knowledge"
+      ],
+      "id": "u9-choice-002"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Differences in citation styles come down to formatting differences in ______.",
+      "answer": "D",
+      "options": [
+        "the order of the information elements",
+        "capitalization, punctuation, and presentation of the author’s name",
+        "how the individual references are presented within the text.",
+        "All of them."
+      ],
+      "id": "u9-choice-003"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following items is optional when citing an article from a journal?",
+      "answer": "A",
+      "options": [
+        "Issue Number",
+        "Author(s)",
+        "Publisher",
+        "Title of Journal"
+      ],
+      "id": "u9-choice-004"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The following items must be included except for ______ when a book or a monograph is cited.",
+      "answer": "A",
+      "options": [
+        "contact information",
+        "author(s) or editors",
+        "date and place of publication",
+        "book title and publisher"
+      ],
+      "id": "u9-choice-005"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following names is given by parents or Church at birth in an English-speaking country?",
+      "answer": "A",
+      "options": [
+        "First name",
+        "Family name",
+        "Surname",
+        "Middle name"
+      ],
+      "id": "u9-choice-006"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In the English name “E. J. Milner-Gulland”, the full stops after “E” and “J” indicate that ______",
+      "answer": "A",
+      "options": [
+        "the corresponding names are abbreviated",
+        "a last name is put before it",
+        "the corresponding names are unknown",
+        "the two parts make up a last name"
+      ],
+      "id": "u9-choice-007"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "In a single citation, the names of two authors can be listed in the following ways except for ______",
+      "answer": "A",
+      "options": [
+        "Full stop (.)",
+        "and",
+        "Comma (,)",
+        "&"
+      ],
+      "id": "u9-choice-008"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "When citing the title of an article, if there is a subtitle, a ______ or an em dash is used between them.",
+      "answer": "A",
+      "options": [
+        "colon",
+        "full stop",
+        "slash",
+        "hyphen"
+      ],
+      "id": "u9-choice-009"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following errors belong to the common errors in the “in-text citations”?",
+      "answer": "A",
+      "options": [
+        "Citing a cross reference without reading the original source.",
+        "Errors in listing names of authors, journal, year, volume number, etc.",
+        "Error in number of authors listed.",
+        "Incorporating irrelevant information."
+      ],
+      "id": "u9-choice-010"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "Which of the following errors belong to the common errors in the “reference list”?",
+      "answer": "A",
+      "options": [
+        "The journal format is not followed/not adhered to.",
+        "Duplication of citation in the manuscript.",
+        "Citing a cross reference without reading the original source.",
+        "Citing a reference based on its abstract only."
+      ],
+      "id": "u9-choice-011"
+    },
+    {
+      "unit": 9,
+      "part": "Part I",
+      "type": "choice",
+      "typeLabel": "选择题",
+      "question": "The Advantages of Using Endnotes exclude ______.",
+      "answer": "A",
+      "options": [
+        "flipping to the end of the research paper to find the information.",
+        "less distracting to the reader and allowing the narrative to flow better",
+        "not cluttering up the page",
+        "allowing the reader to read and contemplate all the notes at once"
+      ],
+      "id": "u9-choice-012"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A citation style is a set of guidelines on how to cite sources in your academic writing.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-013"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Not all citations appearing in the text need to be present in the References section.",
+      "answer": "B",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-014"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "When formatting in parenthetical citations, you include identifying details of the source in parentheses in the text.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-015"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A footnote is a note placed at the bottom of a page in a document, used to provide additional information, clarification, or references.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-016"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "To avoid interrupting the continuity of the text, footnote numbers are placed at the end of the sentence, clause, or phrase containing the quoted or paraphrased material.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-017"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Endnotes are placed at the end of a research paper and arranged sequentially in relation to where the reference appears in the paper.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-018"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Endnotes are used for citations in certain styles, or to add extra information that doesn’t fit smoothly into the main text.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-019"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The endnote number appears after any punctuation, unless the clause ends with an em dash, in which case it appears before it.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-020"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Each endnote has a unique number; don’t repeat the same number even if you cite the same source more than once.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-021"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The terms references and works cited mean the same thing in academic writing.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-022"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The entries are not to be numbered in the Reference section.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-023"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "The first line of each entry flushes with the left-hand margin in the Reference section.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-024"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Begin your Works Cited page on a separate page at the end of your research paper.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-025"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "A bibliography requires you to list all sources used during the course of your work, whether you have referred to them specifically in your paper or not.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-026"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Generally, the subtitles References/Works Cited/ Bibliography will be put at the beginning of the left margin, while occasionally in the center.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-027"
+    },
+    {
+      "unit": 9,
+      "part": "Part II",
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "question": "Some foreign surnames in English are compound surnames, while others have a prefix, such as De, Des, Du, La, Den, etc. Both should be written as a complete surname.",
+      "answer": "A",
+      "options": [
+        "True",
+        "False"
+      ],
+      "id": "u9-judgment-028"
+    }
+  ]
+}

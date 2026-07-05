@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>英语科研写作题库</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="topbar">
+      <div>
+        <p class="eyebrow">English Scientific Paper Writing</p>
+        <h1>英语科研写作题库</h1>
+      </div>
+      <div class="top-actions">
+        <button id="shuffleBtn" class="icon-button" title="换一组随机题" aria-label="换一组随机题">⟳</button>
+        <button id="resetBtn" class="ghost-button">重置进度</button>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="学习进度">
+      <div class="metric">
+        <span>题库总数</span>
+        <strong id="totalCount">0</strong>
+      </div>
+      <div class="metric">
+        <span>已掌握</span>
+        <strong id="masteredCount">0</strong>
+      </div>
+      <div class="metric">
+        <span>本组题数</span>
+        <strong id="visibleCount">0</strong>
+      </div>
+      <div class="metric accent">
+        <span>掌握规则</span>
+        <strong>答对 3 次</strong>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <aside class="filters" aria-label="筛选">
+        <label>
+          单元
+          <select id="unitFilter"></select>
+        </label>
+        <label>
+          题型
+          <select id="typeFilter"></select>
+        </label>
+        <div class="auto-skip-note">已掌握题目自动跳过；每组最多 20 题。</div>
+        <div class="progress-block">
+          <div class="progress-label">
+            <span>总掌握度</span>
+            <span id="progressText">0%</span>
+          </div>
+          <div class="progress-track">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+        </div>
+        <div id="unitBreakdown" class="breakdown"></div>
+      </aside>
+
+      <section class="practice-panel">
+        <div class="question-head">
+          <div>
+            <p id="questionMeta" class="question-meta"></p>
+            <h2 id="questionText"></h2>
+          </div>
+          <div id="masteryBadge" class="mastery-badge">0/3</div>
+        </div>
+
+        <div id="answerArea" class="answer-area"></div>
+        <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+
+        <div class="practice-actions">
+          <button id="prevBtn" class="ghost-button">上一题</button>
+          <button id="submitBtn" class="primary-button">提交答案</button>
+          <button id="nextBtn" class="ghost-button">下一题</button>
+        </div>
+      </section>
+
+      <aside class="queue-panel" aria-label="题目列表">
+        <div class="queue-head">
+          <strong>题目列表</strong>
+          <span id="queueHint"></span>
+        </div>
+        <div id="questionList" class="question-list"></div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
